@@ -8,7 +8,7 @@ to read the file already when the model is still running, e.g. to see
 the first few ours of weather prediction.
 
 Fimex does not use file-locks for reading: Graphical interfaces like
-[[http://diana.met.no|diana]] which read via Fimex might keep the file
+[diana](http://diana.met.no) which read via Fimex might keep the file
 open as long as it does not change, therefor locking the file for too
 long to allow writers to update the files. Writing additional data to
 an existing file is usually not a problem, in particularly when the
@@ -16,7 +16,7 @@ reader re-opens the file when it has updated the time-stamp `mtime`.
 
 Fimex does not implement file-locking for writers generally, though in
 particularly with the
-[[http://fimex.met.no/doc/fillWriterDoc.html|fillWriter]] interface
+[fillWriter](http://fimex.met.no/doc/fillWriterDoc.html) interface
 this situation might change, in particular for netcdf-files
 
 

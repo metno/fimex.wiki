@@ -1,37 +1,37 @@
 # News
-For NEWS from after May 2019, please see [[https://github.com/metno/fimex/blob/master/NEWS|NEWS]].
+For NEWS from after May 2019, please see [NEWS](https://github.com/metno/fimex/blob/master/NEWS).
 
 # News Archive
-- 2019-05-08 [[https://github.com/metno/fimex/releases/tag/v1.0.0|fimex-1.0.0]]
-  - please see [[https://github.com/metno/fimex/blob/v1.0.0/NEWS|NEWS]]
-- 2018-11-01 [[https://github.com/metno/fimex/releases/tag/fimex_0_67_0__1|fimex-0.67.0]]
-  - please see [[https://github.com/metno/fimex/blob/fimex_0_67_0__1/NEWS|NEWS]]
-- 2018-02-07 [[https://github.com/metno/fimex/releases/tag/fimex_0_66_0__1|fimex-0.66.0]]
-  - please see [[https://github.com/metno/fimex/blob/fimex_0_66_0__1/NEWS|NEWS]]
-- 2017-10-25 [[https://github.com/metno/fimex/releases/tag/fimex_0_65_0__1|fimex-0.65.0]]
-  - please see [[https://github.com/metno/fimex/blob/fimex_0_65_0__1/NEWS|NEWS]]
-- 2017-09-05 [[https://github.com/metno/fimex/releases/tag/fimex_0_64_0__1|fimex-0.64.0]]
+- 2019-05-08 [fimex-1.0.0](https://github.com/metno/fimex/releases/tag/v1.0.0)
+  - please see [NEWS](https://github.com/metno/fimex/blob/v1.0.0/NEWS)
+- 2018-11-01 [fimex-0.67.0](https://github.com/metno/fimex/releases/tag/fimex_0_67_0__1)
+  - please see [NEWS](https://github.com/metno/fimex/blob/fimex_0_67_0__1/NEWS)
+- 2018-02-07 [fimex-0.66.0](https://github.com/metno/fimex/releases/tag/fimex_0_66_0__1)
+  - please see [NEWS](https://github.com/metno/fimex/blob/fimex_0_66_0__1/NEWS)
+- 2017-10-25 [fimex-0.65.0](https://github.com/metno/fimex/releases/tag/fimex_0_65_0__1)
+  - please see [NEWS](https://github.com/metno/fimex/blob/fimex_0_65_0__1/NEWS)
+- 2017-09-05 [fimex-0.64.0](https://github.com/metno/fimex/releases/tag/fimex_0_64_0__1)
   - vertical transformation / interpolation supports ensemble dimensions
   - function to convert specific humidity to relative humidity
   - support for oblique mercator and geostationary projections (contributed by SMHI)
   - cmake build, support for building with eccodes
-- 2017-05-12 [[https://github.com/metno/fimex/commits/fimex_0_63_7|github]]
+- 2017-05-12 [github](https://github.com/metno/fimex/commits/fimex_0_63_7)
   - more bugfixes logging
-- 2017-04-05 fimex-0.63.6 [[https://github.com/metno/fimex/commits/fimex_0_63_6|github]]
+- 2017-04-05 fimex-0.63.6 [github](https://github.com/metno/fimex/commits/fimex_0_63_6)
   - bugfix logging
-- 2017-03-20 fimex-0.63.5 [[https://github.com/metno/fimex/commits/fimex_0_63_5|github]]
+- 2017-03-20 fimex-0.63.5 [github](https://github.com/metno/fimex/commits/fimex_0_63_5)
   - bugfix of bugfix in fortran interface
-- 2017-03-20 fimex-0.63.4 [[https://github.com/metno/fimex/commits/fimex_0_63_4|github]]
+- 2017-03-20 fimex-0.63.4 [github](https://github.com/metno/fimex/commits/fimex_0_63_4)
   - bugfix in fortran interface
   - bugfixes elsewhere
   - logging reorganization
   - faster implementation of extractor
-- 2016-11-25 fimex-0.63.3 [[https://github.com/metno/fimex/commits/fimex_0_63_3|github]]
+- 2016-11-25 fimex-0.63.3 [github](https://github.com/metno/fimex/commits/fimex_0_63_3)
   - `fimex-0.63.3.tar.gz` does not contain test/cdmGribWriterConfig_append.xml, please fetch this file from github
   - new data type `CDM_STRINGS` corresponding to NetCDF `NC_STRING`
   - added grib2 codes to config
   - grib output append
-- 2016-09-27 fimex-0.63.2 [[https://github.com/metno/fimex/commits/fimex_0_63_2|github]]
+- 2016-09-27 fimex-0.63.2 [github](https://github.com/metno/fimex/commits/fimex_0_63_2)
   - bugfixes in CDMPressureConversions
   - bugfixes in CDMInterpolator / CDMVerticalInterpolator
 - 2016-06-16 fimex-0.63.1
@@ -193,7 +193,7 @@ For NEWS from after May 2019, please see [[https://github.com/metno/fimex/blob/m
   - add support for logarithmic units
   - fix mercator-axes from grib-files
 - 2013-10-21 fimex-0.49
-  - adding [[http://fimex.met.no/doc/fortran90.html#fortran90|fortran90]] interface
+  - adding [fortran90](http://fimex.met.no/doc/fortran90.html#fortran90) interface
   - improved C interface
   - fix scaling of CDMReaderWriter
   - fix parsing of process.rotateVector.direction
@@ -343,8 +343,8 @@ For NEWS from after May 2019, please see [[https://github.com/metno/fimex/blob/m
 - 2012-02-14 Fimex Workshop at met.no
   - {{:fimex:fimexintroduction.pdf|Fimex Introduction by Heiko Klein}}
   - {{:fimex:sms-fimex.pdf|Fimex used in Production (SMS), (norwegian) by Arild Burud}}
-  - [[https://diana.wiki.met.no/doku.php?id=diana_smallpresentations|Diana and Fimex, (norwegian) by Lisbeth Bergholt]]
-  - [[https://dokit.met.no/formatstandard/oversett_felt_cf/start|Internal (met.no) translation table between felt parameters and CF standard_names]]
+  - [Diana and Fimex, (norwegian) by Lisbeth Bergholt](https://diana.wiki.met.no/doku.php?id=diana_smallpresentations)
+  - [Internal (met.no) translation table between felt parameters and CF standard_names](https://dokit.met.no/formatstandard/oversett_felt_cf/start)
 - 2012-02-07 fimex-0.35.1
   - enable reading of felt-files in lambert-projection
   - improving performance: vectorization of vector-interpolation
@@ -425,9 +425,9 @@ For NEWS from after May 2019, please see [[https://github.com/metno/fimex/blob/m
   - metgm-improved, pre-production
   - remove deprecated FeltCDMReader (use FeltCDMReader2)
 - 2011-06-16 fimex-0.29
-  - much improved and production ready [[http://sourceforge.net/projects/wdb/|wdb]]-reader
+  - much improved and production ready [wdb](http://sourceforge.net/projects/wdb/)-reader
   - beta version of MetGM / STANAG6022 reader and writer
-  - support for [[http://www.unidata.ucar.edu/software/netcdf/ncml/v2.2/FmrcAggregation.html|FMRC]] / reference time axis
+  - support for [FMRC](http://www.unidata.ucar.edu/software/netcdf/ncml/v2.2/FmrcAggregation.html) / reference time axis
   - faster build-process / better portability (ported to AIX)
   - mercator and lambert projection support in grib-reader
   - better handling of netcdf-files with unknown units
@@ -556,7 +556,7 @@ For NEWS from after May 2019, please see [[https://github.com/metno/fimex/blob/m
   - adding documentation
   - fix for erroneous felt projections
 - 2008-09-23 fimex-0.9
-  - adding grib-writer (v1 and v2) via [[http://www.ecmwf.int/publications/manuals/grib_api/index.html|grib_api]]
+  - adding grib-writer (v1 and v2) via [grib_api](http://www.ecmwf.int/publications/manuals/grib_api/index.html)
   - improved logging
 - 2008-06-20 fimex-0.8
   - moving headers to fimex/*.h
