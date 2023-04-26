@@ -6,7 +6,7 @@ by running `doxygen Doxyfile`.
 [Mailing List Archive](http://lists.met.no/pipermail/fimex/)
 
 # Fimex Documents and Presentations
-- [Fimex Introduction](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/fimexintroduction.pdf}
+- [Fimex Introduction](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/fimexintroduction.pdf)
 - [documentation for fimex 0.34](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/fimex-0.34beta.pdf)
 - [RFimex manual](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/rfimex-manual.pdf)
 - [ADPC Workshop Nov. 2014](http://www.adpc.net/igo/contents/Media/media-news.asp?pid=723)
