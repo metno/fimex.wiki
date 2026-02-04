@@ -203,3 +203,5 @@ Known status of OpenDAP authentication support (applies to `fimex` and `ncdump`)
 - For Ubuntu 16.04 (xenial, EOL), both URL and netrc seem to work.
 - For Ubuntu 18.04 (bionic), username and password cannot be read from netrc, but can be specified in the URL.
 - For Ubuntu 20.04 (focal), username and password can only be read from netrc, but cannot be specified in the URL.
+- For Ubuntu 22.04 (jammy), username and password can only be read from netrc.
+- For Ubuntu 24.04 (noble), it does not seem to be possible to pass authentication.
