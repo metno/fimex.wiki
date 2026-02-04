@@ -9,6 +9,8 @@ data and to extract only parts of the files.
 
 For simple usage, Fimex comes also with the command line program
 `fimex`.
+A python binding, including an xarray backend, is available on
+[pypi](https://pypi.org/project/pyfimex/).
 
 Fimex is built around the
 [Unidata NetCDF Common Data Model](https://docs.unidata.ucar.edu/netcdf-java/4.6/userguide/CDM/).
