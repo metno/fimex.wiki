@@ -63,10 +63,6 @@ Since fimex 0.63, Ubuntu packages are available on launchpad from the
 Fimex is also available as a conda-forge package named `fimex`.
 The build recipe is on [conda-forge/fimex-feedstock](https://github.com/conda-forge/fimex-feedstock/).
 
-New versions are announced in the mailing-list (see below)
-
-
-
 # Support
 
 - to report issues, please use [github](https://github.com/metno/fimex/issues/)
