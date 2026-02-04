@@ -63,10 +63,9 @@ The build recipe is on [conda-forge/fimex-feedstock](https://github.com/conda-fo
 
 New versions are announced in the mailing-list (see below)
 
+
+
 # Support
 
 - to report issues, please use [github](https://github.com/metno/fimex/issues/)
 - to submit pull request, please use github
-- there is a mailing-list for fimex at
-  http://lists.met.no/mailman/listinfo/fimex, which is generally
-  low-volume

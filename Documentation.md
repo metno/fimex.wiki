@@ -3,8 +3,6 @@ and can be generated with the program
 [doxygen](http://www.stack.nl/~dimitri/doxygen/)
 by running `doxygen Doxyfile`.
 
-[Mailing List Archive](http://lists.met.no/pipermail/fimex/)
-
 # Fimex Documents and Presentations
 - [Fimex Introduction](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/fimexintroduction.pdf)
 - [documentation for fimex 0.34](https://rgw.met.no/0c541cf629a545769d10585a9ea2043f:documentation/fimex-0.34beta.pdf)
